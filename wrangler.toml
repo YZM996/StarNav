@@ -5,7 +5,7 @@ compatibility_date = "2024-01-01"
 [[d1_databases]]
 binding = "NAV_DB"
 database_name = "book"
-database_id = "c71211ff-2219-4cbb-8335-62e7455bd936"
+database_id = "4fc53c6f-b005-488a-a890-8257c397041a"
 
 [[kv_namespaces]]
 binding = "NAV_AUTH"

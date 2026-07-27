@@ -9,4 +9,4 @@ database_id = "4fc53c6f-b005-488a-a890-8257c397041a"
 
 [[kv_namespaces]]
 binding = "NAV_AUTH"
-id = "3351cfb3a77949b5952f9bc43b4d1d98"
+id = "b192a87883854ce4a900afc96e3ebdb2"
